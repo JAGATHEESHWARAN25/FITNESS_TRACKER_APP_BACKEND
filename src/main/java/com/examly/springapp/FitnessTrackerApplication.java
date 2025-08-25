@@ -18,7 +18,7 @@ public class FitnessTrackerApplication {
 		return new WebMvcConfigurer() {
 			@Override
 			public void addCorsMappings(CorsRegistry registry) {
-				registry.addMapping("/**").allowedOrigins("http://localhost:8081").allowedMethods("*");
+				registry.addMapping("/**").allowedOrigins("https://fitness-tracker-app-frontend.vercel.app").allowedMethods("*");
 			}
 		};
 	}
